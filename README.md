@@ -44,14 +44,14 @@ Data mentah ada di [`data/raw/dataset_visdat_mentah.csv`](data/raw/dataset_visda
 
 ```mermaid
 flowchart LR
-    A[Data GPS mentah<br/>2.811 titik] --> B[Tambah kolom<br/>jadwal kerja]
-    B --> C[Hitung jarak<br/>Haversine]
-    C --> D[Tandai bergerak<br/>speed ≥ 0,5 m/s]
-    D --> E[Gabungkan menjadi<br/>perjalanan]
-    D --> F[Deteksi titik<br/>berhenti ≥ 5 menit]
-    E --> G[5 berkas CSV]
+    A["Data GPS mentah<br>2.811 titik"] --> B["Tambah kolom<br>jadwal kerja"]
+    B --> C["Hitung jarak<br>Haversine"]
+    C --> D["Tandai bergerak<br>speed minimal 0,5 m per detik"]
+    D --> E["Gabungkan menjadi<br>perjalanan"]
+    D --> F["Deteksi titik berhenti<br>minimal 5 menit"]
+    E --> G["5 berkas CSV"]
     F --> G
-    G --> H[Dashboard<br/>Tableau]
+    G --> H["Dashboard<br>Tableau"]
 ```
 
 1. **Kolom jadwal**: setiap pencatatan dicocokkan dengan fase jadwal kerja (`ket`, `jam_lokal`, `urutan_fase`, `fase_jadwal`, `status_gerak`).
