@@ -1,0 +1,8 @@
+urutan_fase,fase_jadwal,ket,durasi_menit,menit_bergerak,jarak_km,persen_bergerak,kontribusi_jarak_persen
+0,Sebelum jam kerja,di luar jam kerja,23.467,0.0,0.01,0.0,0.054
+1,Kerja pagi,kerja,180.217,26.033,8.808,14.446,48.876
+2,Istirahat sarapan,istirahat,30.067,0.0,0.0,0.0,0.0
+3,Kerja lanjutan,kerja,90.017,8.067,2.759,8.961,15.312
+4,Istirahat makan siang dan sholat,istirahat,59.95,5.317,1.602,8.869,8.889
+5,Kerja sore,kerja,90.2,12.1,4.832,13.415,26.814
+6,Setelah jam pulang,di luar jam kerja,41.433,0.0,0.01,0.0,0.056

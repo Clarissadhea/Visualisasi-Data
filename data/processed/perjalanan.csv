@@ -1,0 +1,11 @@
+trip_id,mulai,selesai,fase_mulai,fase_selesai,durasi_menit,jarak_km,kecepatan_rata_kmh,kecepatan_maks_kmh,lat_awal,lon_awal,lat_akhir,lon_akhir
+1,07:04:57,07:07:09,Kerja pagi,Kerja pagi,2.383,0.05,2.473,3.185,-1.988,115.498,-1.988,115.498
+2,07:10:27,07:13:45,Kerja pagi,Kerja pagi,3.483,1.257,24.044,39.022,-1.988,115.498,-1.985,115.506
+3,07:39:10,07:44:18,Kerja pagi,Kerja pagi,5.317,1.919,23.571,36.308,-1.985,115.506,-1.997,115.509
+4,07:52:00,07:57:52,Kerja pagi,Kerja pagi,6.05,1.214,18.43,32.524,-1.997,115.508,-1.996,115.509
+5,09:25:57,09:30:32,Kerja pagi,Kerja pagi,4.767,1.563,19.368,26.785,-1.996,115.509,-1.99,115.508
+6,09:35:07,09:45:45,Kerja pagi,Kerja pagi,10.817,2.711,19.341,28.262,-1.99,115.508,-1.999,115.511
+7,11:41:02,11:48:00,Kerja lanjutan,Kerja lanjutan,7.15,1.946,19.689,27.154,-1.999,115.511,-1.99,115.508
+8,11:57:53,12:02:17,Kerja lanjutan,Istirahat makan siang dan sholat,4.583,1.563,20.057,25.627,-1.99,115.508,-1.996,115.509
+9,12:57:05,13:12:39,Istirahat makan siang dan sholat,Kerja sore,15.767,5.529,22.041,38.279,-1.996,115.509,-2.015,115.535
+10,13:23:17,13:23:17,Kerja sore,Kerja sore,0.183,0.008,4.03,4.03,-2.015,115.535,-2.015,115.535
