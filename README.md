@@ -171,4 +171,4 @@ Skrip ini membaca data mentah dan menulis ulang kelima berkas di `data/processed
 **Clarissa Dhea Allisya** · NIM 2410817220023
 UAS Visualisasi Data
 
-🔗 [LinkedIn]((https://lnkd.in/p/gZxzq8fD))
+🔗 [LinkedIn](LINKEDIN(https://lnkd.in/p/gZxzq8fD))
